@@ -25,7 +25,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Frontend**
 
@@ -92,10 +92,10 @@
 
 ###  Work Experience
 
-** Associate Full-Stack Developer (Contract)** — AppTek *(Sep 2025 – Present)*
+ Associate Full-Stack Developer (Contract)** — AppTek *(Sep 2025 – Present)*
 > Delivered MVPs: Donation System, Scholarship Management System, multi-language Corporate Website (i18n)
 
-** Full-Stack Development Intern** — Developers Hub *(Jul – Aug 2025)*
+Full-Stack Development Intern** — Developers Hub *(Jul – Aug 2025)*
 > Built MERN-based e-commerce & service websites with responsive UIs and secure auth flows
 
 ---
