@@ -15,13 +15,13 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-- 🚀 **Associate Full-Stack Developer** at **AppTek** (Remote) — building scalable MVPs with Next.js & MERN Stack
-- 🤖 Passionate about **AI-powered web apps** — LangChain, Vercel AI SDK, Google Gemini, Groq & OpenAI
-- 🎓 Currently pursuing **B.S. Computer Science** at Virtual University of Pakistan
-- 🌍 Based in **Mardan, KPK, Pakistan**
-- 💡 Love turning ideas into real products — from concept to deployment
+- **Associate Full-Stack Developer** at **AppTek** (Remote) — building scalable MVPs with Next.js & MERN Stack
+-  Passionate about **AI-powered web apps** — LangChain, Vercel AI SDK, Google Gemini, Groq & OpenAI
+-  Currently pursuing **B.S. Computer Science** at Virtual University of Pakistan
+-  Based in **Mardan, KPK, Pakistan**
+-  Love turning ideas into real products — from concept to deployment
 
 ---
 
@@ -78,7 +78,7 @@
 </p>
 
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <div align="center">
 
@@ -90,18 +90,18 @@
 
 ---
 
-### 💼 Work Experience
+###  Work Experience
 
-**🔹 Associate Full-Stack Developer (Contract)** — AppTek *(Sep 2025 – Present)*
+** Associate Full-Stack Developer (Contract)** — AppTek *(Sep 2025 – Present)*
 > Delivered MVPs: Donation System, Scholarship Management System, multi-language Corporate Website (i18n)
 
-**🔹 Full-Stack Development Intern** — Developers Hub *(Jul – Aug 2025)*
+** Full-Stack Development Intern** — Developers Hub *(Jul – Aug 2025)*
 > Built MERN-based e-commerce & service websites with responsive UIs and secure auth flows
 
 ---
 
 <div align="center">
-  <i>⚡ "Code is not just syntax — it's a solution to someone's real problem." ⚡</i>
+  <i> "Code is not just syntax — it's a solution to someone's real problem." </i>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=haroonkpk&color=00D9FF&style=for-the-badge" alt="Profile Views"/>
 </div>
